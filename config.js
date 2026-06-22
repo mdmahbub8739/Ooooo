@@ -37,7 +37,7 @@ window.OMNIFLIX_CONFIG = {
   //     when you want to fully self-host.
   ANIME_WORKERS: [
     { name: 'AnimeSalt',  url: 'https://animesalt.pasamaraooo49.workers.dev/',         lang: 'sub', api: 'url'    },
-    { name: 'ToonStream', url: 'https://goonstream.pasamaraooo49.workers.dev/', lang: 'dub', api: 'legacy' },
+    { name: 'ToonStream', url: 'https://tstream.pasamaraooo49.workers.dev/', lang: 'dub', api: 'legacy' },
     { name: 'AnimeDekho', url: 'https://dekho.pasamaraooo49.workers.dev/', lang: 'sub', api: 'url' },
   ],
 };
