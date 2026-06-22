@@ -38,6 +38,6 @@ window.OMNIFLIX_CONFIG = {
   ANIME_WORKERS: [
     { name: 'AnimeSalt',  url: 'https://4k.pasamaraooo49.workers.dev/',         lang: 'sub', api: 'url'    },
     { name: 'ToonStream', url: 'https://goonstream.pasamaraooo49.workers.dev/', lang: 'dub', api: 'legacy' },
-    { name: 'AnimeDekho', url: 'https://REPLACE-WITH-YOUR-ANIMEDEKHO-WORKER.workers.dev/', lang: 'sub', api: 'url' },
+    { name: 'AnimeDekho', url: 'https://dekho.pasamaraooo49.workers.dev/', lang: 'sub', api: 'url' },
   ],
 };
